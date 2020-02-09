@@ -1,0 +1,1 @@
+* [visual reference (magazine layout)](https://www.lucidpress.com/pages/templates/magazines/introspective-digital-magazine-template)
